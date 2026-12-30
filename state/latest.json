@@ -1,5 +1,5 @@
 {
-  "extractDatetime": "2026-12-29 06:27:39",
+  "extractDatetime": "2026-12-30 06:27:43",
   "last_alert_date": "2026-12-25",
   "units": {
     "27090|Andrews ABC Board": 12,
@@ -87,6 +87,7 @@
     "27169|Pittsboro ABC Board": 30,
     "27169|Ramseur ABC Board": 18,
     "27169|Randleman ABC Board": 36,
+    "27169|Red Springs ABC Board": 6,
     "27169|Reidsville ABC Board": 36,
     "27169|Rowan/Kannapolis ABC Board": -6,
     "27169|Rutherfordton ABC Board": 30,
